@@ -1,0 +1,74 @@
+@__HostAddress = http://localhost:5231
+
+GET {{__HostAddress}}/hello
+Accept: application/json
+
+###
+GET {{__HostAddress}}/users
+Accept: application/json
+
+###
+GET {{__HostAddress}}/error
+Accept: application/json
+
+###
+GET {{__HostAddress}}/employees
+Accept: application/json
+
+###
+GET {{__HostAddress}}/employees/1
+Accept: application/json
+
+###
+POST  {{__HostAddress}}/employees
+Accept: application/json
+Content-Type: application/json
+
+{
+  "id" : 0,
+  "name": "John Doe",
+  "salary": 50000,
+  "departmentId": 1
+}
+
+###
+PUT  {{__HostAddress}}/employees/2
+Accept: application/json
+Content-Type: application/json
+
+{
+  "id" : 2,
+  "name": "Jane Haden",
+  "salary": 70000,
+  "departmentId": 3
+}
+
+###
+GET {{__HostAddress}}/departments
+Accept: application/json
+
+###
+GET {{__HostAddress}}/departments/1
+Accept: application/json
+
+###
+POST  {{__HostAddress}}/departments
+Accept: application/json
+Content-Type: application/json
+
+{
+  "id" : 2,
+  "name": "AI Research"
+}
+
+###
+PUT  {{__HostAddress}}/departments/2
+Accept: application/json
+Content-Type: application/json
+
+{
+  "id" : 2,
+  "name": "Human Resources"
+}
+
+###
